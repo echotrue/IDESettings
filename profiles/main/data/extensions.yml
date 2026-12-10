@@ -60,6 +60,8 @@ enabled:
   - id: PKief.material-icon-theme
     uuid: 5db78037-f674-459f-a236-db622c427c5b
     version: 5.33.1
+  - id: r3inbowari.gomodexplorer
+    uuid: eaed99b7-b989-46fc-a044-56dd0ce8e574
   - id: sumneko.lua
     uuid: 3a15b5a7-be12-47e3-8445-88ee3eabc8b2
   - id: Vue.volar
