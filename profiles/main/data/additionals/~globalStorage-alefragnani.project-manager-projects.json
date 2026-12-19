@@ -206,5 +206,13 @@
 		"tags": [],
 		"enabled": true,
 		"profile": ""
+	},
+	{
+		"name": "protoc-gen-game",
+		"rootPath": "d:\\data\\github\\protoc-gen-game",
+		"paths": [],
+		"tags": [],
+		"enabled": true,
+		"profile": ""
 	}
 ]
